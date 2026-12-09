@@ -1,0 +1,35 @@
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores e IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Archivos de configuración local
+.env
+.env.*
+!.env.example
+
+# Cachés
+.cache/
+__pycache__/
+*.py[cod]
+
+# Archivos auxiliares de edición fotográfica
+*.xmp
+
+# Archivos de respaldo
+*.backup
+*.old
